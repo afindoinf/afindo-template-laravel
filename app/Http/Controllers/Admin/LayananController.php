@@ -31,6 +31,7 @@ class LayananController extends Controller
                 "orderable" => false,
                 "searchable" => false,
                 "name" => "checkbox",
+                "header" => "checkbox",
                 "width" => "5%"
             ],
             [
@@ -38,6 +39,7 @@ class LayananController extends Controller
                 "orderable" => false,
                 "searchable" => false,
                 "name" => "No",
+                "header" => "No",
                 "class" => "text-center",
                 "cetak" => true,
                 "width" => "5%"
@@ -45,6 +47,7 @@ class LayananController extends Controller
             [
                 "data" => "NamaLayanan",
                 "name" => "NamaLayanan",
+                "header" => "Nama Layanan",
                 "cetak" => true
             ],
             [
@@ -52,6 +55,7 @@ class LayananController extends Controller
                 "class" => "text-center",
                 "data" => "action",
                 "name" => "#",
+                "header" => "#",
                 "cetak" => false,
                 "delete" => true,
                 "width" => "5%"

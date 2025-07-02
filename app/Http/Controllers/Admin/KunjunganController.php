@@ -29,21 +29,25 @@ class KunjunganController extends Controller
                 "orderable" => false,
                 "searchable" => false,
                 "name" => "No",
+                "header" => "No",
                 "cetak" => true
             ],
             [
                 "data" => "TanggalJam",
-                "name" => "Tanggal Kunjungan",
+                "name" => "TanggalJam",
+                "header" => "Tanggal Kunjungan",
                 "cetak" => true
             ],
             [
                 "data" => "JamDilayani",
-                "name" => "Dilayani Pada",
+                "name" => "JamDilayani",
+                "header" => "Dilayani Pada",
                 "cetak" => true
             ],
             [
                 "data" => "NoAntrian",
-                "name" => "No. Antrian",
+                "name" => "NoAntrian",
+                "header" => "No. Antrian",
                 "cetak" => true,
                 "class" => "text-right",
                 "total" => true,
@@ -52,17 +56,20 @@ class KunjunganController extends Controller
             ],
             [
                 "data" => "NamaLoket",
-                "name" => "Nama Loket",
+                "name" => "NamaLoket",
+                "header" => "Nama Loket",
                 "cetak" => true
             ],
             [
                 "data" => "NamaLayanan",
-                "name" => "Nama Layanan",
+                "name" => "NamaLayanan",
+                "header" => "Nama Layanan",
                 "cetak" => true
             ],
             [
                 "data" => "NilaiSPM",
-                "name" => "Anggap Saja Rupiah",
+                "name" => "NilaiSPM",
+                "header" => "Anggap Saja Rupiah",
                 "cetak" => true,
                 "class" => "text-right",
                 "total" => true,
@@ -72,6 +79,7 @@ class KunjunganController extends Controller
             [
                 "data" => "StatusAntrian",
                 "name" => "Status",
+                "header" => "Status",
                 "cetak" => false,
                 "class" => "text-center"
             ],
