@@ -28,16 +28,20 @@ class HakAksesController extends Controller
                 "orderable" => false,
                 "searchable" => false,
                 "name" => "No",
+                "header" => "No",
                 "width" => "5%"
             ],
             [
                 "data" => "NamaLevel",
-                "name" => "Nama Level",
+                "name" => "NamaLevel",
+                "header" => "Nama Level",
             ],
             [
                 "class" => "text-center",
                 "data" => "action",
+                "header" => "action",
                 "name" => "#",
+                "searchable" => false,
                 "width" => "5%"
             ],
 

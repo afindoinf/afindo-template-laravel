@@ -16,7 +16,7 @@
             clear: both;
             border-collapse: collapse;
             border-spacing: 0;
-            overflow: hidden;
+            /* overflow: hidden; */
         }
 
         table.dataTable thead th {
@@ -238,10 +238,10 @@
                 <thead>
                     <tr>
                         @foreach ($columns as $column)
-                            @if ($column['name'] == 'checkbox')
+                            @if ($column['header'] == 'checkbox')
                                 <th><input type="checkbox" id="checkAll" /></th>
                             @else
-                                <th>{{ $column['name'] }}</th>
+                                <th>{{ $column['header'] }}</th>
                             @endif
                         @endforeach
                     </tr>

@@ -30,26 +30,31 @@ class TugasController extends Controller
                 "orderable" => false,
                 "searchable" => false,
                 "name" => "No",
+                "header" => "No",
                 "cetak" => true
             ],
             [
                 "data" => "kodepegawai",
-                "name" => "Kode Peg.",
+                "name" => "kodepegawai",
+                "header" => "Kode Peg.",
                 "cetak" => true
             ],
             [
                 "data" => "tanggal",
-                "name" => "Tanggal",
+                "name" => "tanggal",
+                "header" => "Tanggal",
                 "cetak" => true
             ],
             [
                 "data" => "jamdatang",
-                "name" => "Jam Datang",
+                "name" => "jamdatang",
+                "header" => "Jam Datang",
                 "cetak" => true
             ],
             [
                 "data" => "jampulang",
-                "name" => "Jam Pulang",
+                "name" => "jampulang",
+                "header" => "Jam Pulang",
                 "cetak" => true
             ],
         ];

@@ -31,47 +31,56 @@ class LoketController extends Controller
                 "orderable" => false,
                 "searchable" => false,
                 "name" => "No",
+                "header" => "No",
                 "cetak" => true
             ],
             [
                 "data" => "NamaLoket",
                 "name" => "NamaLoket",
+                "header" => "Nama Loket",
                 "cetak" => true
             ],
             [
                 "data" => "NoLoket",
-                "name" => "No Loket",
+                "name" => "NoLoket",
+                "header" => "No Loket",
                 "cetak" => true
             ],
             [
                 "data" => "TglLoket",
-                "name" => "Tgl Loket",
+                "name" => "TglLoket",
+                "header" => "Tgl Loket",
                 "cetak" => true
             ],
             [
                 "data" => "FileAudio",
-                "name" => "File Audio",
+                "name" => "FileAudio",
+                "header" => "File Audio",
                 "cetak" => true
             ],
             [
                 "data" => "FotoLoket",
-                "name" => "Foto Loket",
+                "name" => "FotoLoket",
+                "header" => "Foto Loket",
                 "cetak" => true
             ],
             [
                 "data" => "IDLoket",
-                "name" => "ID Loket",
+                "name" => "IDLoket",
+                "header" => "ID Loket",
                 "cetak" => true,
                 "class" => "text-right"
             ],
             [
                 "data" => "UserName",
                 "name" => "Username",
+                "header" => "Username",
                 "cetak" => true
             ],
             [
                 "data" => "action",
                 "name" => "#",
+                "header" => "#",
                 "cetak" => false,
                 "delete" => true
             ],
